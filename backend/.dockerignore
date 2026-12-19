@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_cache
+.coverage
+htmlcov/
+tests/
+pytest.ini
+*.txt
+.env
